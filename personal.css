@@ -49,6 +49,39 @@ button {
 
 /* 
 
+MODAL
+
+*/
+
+
+.modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    trtansform: translate(-50% -50%);
+    width: 90%;
+    max-width: 1100px;
+    height: 700px;
+    box-shadow: 0 20px 80px 0 rgb(0, 0, 0, 0.55);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+}
+
+.modal-half {
+    width: 50%;
+}
+
+.modal-about {
+    background-color: rgb(245 ,245, 245)
+}
+
+.modal-contact {
+    background-color: #242424;
+}
+
+/* 
+
 NAVIGATION BAR STYLING
 
 */
