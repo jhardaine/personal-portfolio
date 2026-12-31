@@ -22,6 +22,28 @@ section {
     background-color: rgb(228, 229, 230);
 }
 
+input, textarea {
+    width: 100%;
+    background-color: #242424;
+    color: white;
+    outline: none;
+    border: 1.5px solid #fff;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+}
+
+textarea {
+    resize: vertical;
+    height: 100px;
+    margin-top: 6px;
+}
+ 
+label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
 #landing-page {
     height: 100vh;
     width: 100%; 
@@ -92,7 +114,7 @@ MODAL
 .modal-para {
     line-height: 1.6;
     font-weight: 370;
-    padding: 0 45px;
+    padding: 0 35px;
 }
 .modal-qual {
     display: flex;
@@ -135,9 +157,16 @@ transform: scale(1);
 .modal-contact {
     background-color: #242424;
     color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: Center;
+    align-items: center;
+    padding: 45px;
 }
 
-
+.form-item {
+    margin-bottom: 20px;
+}
 /* 
 
 NAVIGATION BAR STYLING
