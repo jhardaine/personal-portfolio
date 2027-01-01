@@ -44,6 +44,11 @@ label {
     font-weight: bold;
 }
 
+input {
+    margin: 25px 0;
+}
+
+
 #landing-page {
     height: 100vh;
     width: 100%; 
@@ -92,14 +97,15 @@ MODAL
 
 .modal-half {
     width: 50%;
-}
-
-.modal-about {
-    background-color: rgb(245 ,245, 245);
     display: flex;
     flex-direction: column;
     justify-content: Center;
     align-items: center;
+}
+
+
+.modal-about {
+    background-color: rgb(245 ,245, 245);
 }
 .modal-about__title {
     font-size: 30px;
@@ -157,16 +163,40 @@ transform: scale(1);
 .modal-contact {
     background-color: #242424;
     color: white;
-    display: flex;
-    flex-direction: column;
-    justify-content: Center;
-    align-items: center;
-    padding: 45px;
+}
+    
+
+.contact-title {
+    font-size: 30px;    
+}
+
+.contact-subtitle {
+    font-size: 15px;
+    padding: 10px 0;
+}
+
+
+#contact-form {
+    padding: 30px 35px;
+    
 }
 
 .form-item {
     margin-bottom: 20px;
+    
 }
+
+.form-submit {
+    background-color: blue;
+    color: white;
+    border: 2px solid blue;
+    font-weight: 700;
+    max-width: 140px;
+    width: 100%;
+    padding: 12px 24px;
+}
+
+
 /* 
 
 NAVIGATION BAR STYLING
